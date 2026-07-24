@@ -1,0 +1,14 @@
+FC=/opt/rocm/llvm/bin/flang
+FFLAGS=-O3 -fopenmp --offload-arch=gfx90a
+LIBS=
+OBJ=laplace.o
+TARGET=laplacef
+
+%.o: %.f90
+	$(FC) $(FFLAGS) -c -o $@ $<
+
+$(TARGET): $(OBJ)
+	$(FC) $(FFLAGS) $(LIBS) -o $@ $^
+
+clean:
+	rm -f $(TARGET) *.o

@@ -1,0 +1,67 @@
+# Compiled binaries
+main
+a.out
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Fortran module files
+*.mod
+*.smod
+
+# Libraries
+*.a
+*.so
+*.dylib
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# MPI output files (if any)
+slurm-*.out
+
+# VSCode / editor configs
+.vscode/
+*.code-workspace
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+._*
+
+# Database / Indexing / Cache files
+._dbindex_/
+.cache/
+*.db
+
+# Nested Git repositories
+supercomputing-user-training/
+week05/Optimising-Serial-Code/
+# week06/Develop-with-OpenMP-1/
+
+
+# Large matrix files
+*.mat
+
+# Assessable tasks
+assignments/
+
+# PHYS4004 / OpenMP offloading generated files
+week09/OpenMP-offloading/**/laplace
+week09/OpenMP-offloading/**/laplacef
+week09/OpenMP-offloading/**/*.o
+week09/OpenMP-offloading/**/slurm-*.out
+week09/OpenMP-offloading/**/*.db
+week09/OpenMP-offloading/**/*.json
+week09/OpenMP-offloading/**/*.sysinfo.txt
+week09/OpenMP-offloading/**/*.bak
+week09/OpenMP-offloading/**/results*.csv
+week09/OpenMP-offloading/**/c_prof*.csv
+week09/OpenMP-offloading/**/multigpu_prof*.csv
+week09/OpenMP-offloading/**/gmon.out

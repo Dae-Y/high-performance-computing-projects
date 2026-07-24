@@ -1,0 +1,15 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  Ts/call  Ts/call  name    
+ 29.60      7.48     7.48                             main (laplace.c:55 @ 400a45)
+ 22.34     13.12     5.64                             main (laplace.c:46 @ 4009d1)
+ 15.55     17.05     3.93                             main (laplace.c:46 @ 400925)
+ 10.79     19.77     2.73                             main (laplace.c:56 @ 400b0c)
+  9.07     22.06     2.29                             main (laplace.c:47 @ 4009a5)
+  5.38     23.42     1.36                             main (laplace.c:47 @ 400979)
+  4.48     24.56     1.13                             main (laplace.c:54 @ 400b56)
+  2.58     25.21     0.65                             main (laplace.c:46 @ 4009a1)
+  0.12     25.24     0.03                             main (laplace.c:45 @ 400a02)
+  0.00     25.24     0.00        1     0.00     0.00  init (laplace.c:77 @ 400c76)
